@@ -195,3 +195,57 @@ nav{top:72px}
 footer{display:grid;grid-template-columns:1fr;gap:18px}
 footer .brand img{width:190px}
 }
+
+/* CORREÇÃO DEFINITIVA DO TAMANHO DAS LOGOS */
+
+header .brand{
+  display:flex;
+  align-items:center;
+  width:auto;
+  max-width:260px;
+  overflow:hidden;
+}
+
+header .brand img{
+  display:block;
+  width:245px !important;
+  max-width:100% !important;
+  height:62px !important;
+  max-height:62px !important;
+  object-fit:contain !important;
+  object-position:left center !important;
+}
+
+.herofoot img{
+  display:block;
+  width:180px !important;
+  max-width:180px !important;
+  height:48px !important;
+  max-height:48px !important;
+  object-fit:contain !important;
+}
+
+footer .brand img{
+  width:190px !important;
+  max-width:190px !important;
+  height:52px !important;
+  max-height:52px !important;
+  object-fit:contain !important;
+}
+
+@media(max-width:540px){
+  header .brand img{
+    width:165px !important;
+    height:48px !important;
+  }
+
+  .herofoot img{
+    width:125px !important;
+    height:38px !important;
+  }
+
+  footer .brand img{
+    width:175px !important;
+    height:48px !important;
+  }
+}
